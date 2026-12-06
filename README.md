@@ -132,6 +132,7 @@ Looking to have a more enjoyable experience when consuming a popular .NET librar
 - [IfSharp](https://github.com/fsprojects/IfSharp) - F# for Jupyter Notebooks.
 - [Math.NET Numerics](https://github.com/mathnet/mathnet-numerics) - Methods and algorithms for numerical computations in science, engineering and every day use. F# specific bindings available.
 - [Math.NET Symbolics](https://github.com/mathnet/mathnet-symbolics/) - A basic open source computer algebra library for .NET, Silverlight and Mono written entirely in F#.
+- [NemReader](https://github.com/hoangdungt2/nemreader-dotnet) - Reads Australian AEMO NEM12 and NEM13 electricity meter data files, with a browser-based viewer built on it.
 - [SIMDArray](https://github.com/jackmott/SIMDArray) - SIMD enhanced Array extensions for faster computation.
 - [Synapses](https://github.com/mrdimosthenis/Synapses) - Neural network library in F#.
 - [m2cgen](https://github.com/BayesWitnesses/m2cgen) - A CLI tool to transpile trained classic ML models into a native F# code with zero dependencies.
